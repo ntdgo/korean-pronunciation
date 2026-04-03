@@ -1,0 +1,4 @@
+node_modules/
+dist/
+src/data/cmudict.json
+package-lock.json

@@ -1,0 +1,43 @@
+{
+  "name": "korean-pronunciation",
+  "version": "1.0.1",
+  "description": "Korean grapheme-to-phoneme converter (g2p). Converts written Korean (Hangul) to its pronunciation.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist/"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "generate-data": "node scripts/inline-data.js",
+    "test": "jest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "korean",
+    "hangul",
+    "g2p",
+    "grapheme-to-phoneme",
+    "pronunciation",
+    "phonetics",
+    "nlp",
+    "korean-nlp",
+    "jamo"
+  ],
+  "author": "Kyubyong Park (original), Node.js port",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Kyubyong/g2pK"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0"
+  }
+}
